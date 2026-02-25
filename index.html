@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguard Advocacia Estratégica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        goldHover: '#B5952F',
+                        darkBg: '#0F1115',
+                        darkCard: '#1A1D24'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-court {
+            background-image: url(/img/close-up-justice-statue.jpg);
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-gray-200 antialiased selection:bg-gold selection:text-black">
+    <nav class="bg-[#15171C] border-b border-gray-800 py-4 px-6 lg:px-8 sticky top-0 z-50 shadow-2xl">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <div class="flex items-center gap-3 cursor-pointer">
+                <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
+                </svg>
+                <span class="text-gold font-serif text-xl font-bold tracking-widest uppercase">Vanguard</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-xs font-bold text-gray-400 hover:text-white tracking-wider transition-colors">INÍCIO</a>
+                <a href="#" class="text-xs font-bold text-gray-400 hover:text-white tracking-wider transition-colors">ATUAÇÃO</a>
+                <a href="#" class="text-xs font-bold text-gray-400 hover:text-white tracking-wider transition-colors">METODOLOGIA</a>
+                
+                <a href="#" class="px-6 py-2.5 bg-gradient-to-r from-gold to-goldHover text-black font-bold text-sm rounded hover:scale-105 transition-transform shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                    CONTATO
+                </a>
+            </div>
+            
+            <div class="md:hidden">
+                <button class="text-gold hover:text-white transition">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+
+    <header class="relative overflow-hidden bg-gradient-to-b from-black to-darkBg pt-16 pb-20 lg:pt-24 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-12">
+            
+            <div class="w-full lg:w-1/2 flex flex-col items-start text-left z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-gold/10 text-gold text-xs font-bold tracking-widest mb-6 border border-gold/20">
+                    ATENDIMENTO ESPECIALIZADO
+                </span>
+                <h1 class="text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-6">
+                    Estratégias Jurídicas Implacáveis para <span class="text-gold">Seu Patrimônio e Sua Liberdade</span>
+                </h1>
+                <p class="text-lg text-gray-400 mb-8 max-w-lg">
+                    Agende uma consultoria estratégica com nossos especialistas.
+                </p>
+                <a href="#" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-black bg-gold rounded shadow-lg hover:bg-goldHover transition-all duration-300 transform hover:scale-105">
+                    QUERO FALAR COM UM ADVOGADO
+                </a>
+            </div>
+
+            <div class="w-full lg:w-1/2 relative flex justify-center lg:justify-end z-10 mt-10 lg:mt-0">
+                <div class="relative w-72 h-96 lg:w-96 lg:h-[32rem] bg-gradient-to-t from-darkBg to-gray-800 rounded-b-full border-b-4 border-gold flex items-end justify-center overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Advogado Vanguard" class="w-full h-full object-cover mix-blend-luminosity opacity-80 hover:opacity-100 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-transparent to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <section class="py-24 bg-darkBg">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Enfrentando um divórcio litigioso?</p>
+                </div>
+
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path></svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Problemas trabalhistas na sua empresa?</p>
+                </div>
+
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path></svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Sendo cobrado indevidamente?</p>
+                </div>
+
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path></svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Necessita de proteção patrimonial?</p>
+                </div>
+
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path></svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Disputas contratuais complexas?</p>
+                </div>
+
+                <div class="bg-darkCard p-8 rounded-lg border border-gray-800/80 flex flex-col items-start hover:border-gold/50 transition duration-300">
+                    <div class="w-10 h-10 rounded-full border border-gold/50 flex items-center justify-center mb-5 bg-gold/5">
+                        <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path></svg>
+                    </div>
+                    <p class="text-white text-base font-medium text-left">Insegurança jurídica em novos negócios?</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-black border-y border-gray-800">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-2xl md:text-3xl font-semibold leading-relaxed text-gray-300">
+                REVELAMOS AS <span class="text-gold font-bold">ESTRATÉGIAS</span> QUE JÁ AJUDARAM CENTENAS DE CLIENTES A <span class="text-gold font-bold">VENCEREM SUAS CAUSAS</span> E GARANTIREM SEUS DIREITOS.
+            </h2>
+        </div>
+    </section>
+
+    <section class="relative py-24 bg-court">
+        <div class="absolute inset-0 bg-darkBg opacity-90"></div>
+        <div class="relative z-10 max-w-5xl mx-auto px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-10 text-center">O QUE VOCÊ TERÁ COM NOSSA ASSESSORIA JURÍDICA:</h2>
+            <div class="max-w-2xl mx-auto">
+                <ul class="space-y-5 text-lg">
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-gold mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Análise minuciosa e técnica do seu caso
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-gold mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Estratégia personalizada focada em resultados rápidos
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-gold mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Atendimento altamente sigiloso e direto com os sócios
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-6 h-6 text-gold mr-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Acompanhamento implacável em todas as instâncias
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<section class="py-24 bg-darkBg relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            
+            <div class="text-center mb-24">
+                <span class="text-gold text-xs font-bold tracking-[0.2em] uppercase mb-4 block">
+                    Nosso Processo
+                </span>
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-white">
+                    Como trabalhamos por você
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16 relative z-10 mt-8">
+                
+                <div class="relative flex flex-col items-start text-left group">
+                    <div class="relative mb-10 w-full h-16">
+                        <span class="absolute -top-8 -left-5 text-[110px] leading-none font-serif font-bold text-gray-800 opacity-30 select-none transition-transform group-hover:-translate-y-2 duration-500 z-0">01</span>
+                        <div class="absolute top-4 left-3 z-10">
+                            <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-white font-bold uppercase text-base tracking-wide mb-3 z-10 relative">Triagem e Análise</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed pr-4 z-10 relative">
+                        Mergulhamos nos detalhes do seu caso para identificar riscos e oportunidades.
+                    </p>
+                </div>
+
+                <div class="relative flex flex-col items-start text-left group">
+                    <div class="relative mb-10 w-full h-16">
+                        <span class="absolute -top-8 -left-5 text-[110px] leading-none font-serif font-bold text-gray-800 opacity-30 select-none transition-transform group-hover:-translate-y-2 duration-500 z-0">02</span>
+                        <div class="absolute top-4 left-3 z-10">
+                            <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-white font-bold uppercase text-base tracking-wide mb-3 z-10 relative">Definição Estratégica</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed pr-4 z-10 relative">
+                        Traçamos o caminho mais curto e seguro para a resolução do conflito.
+                    </p>
+                </div>
+
+                <div class="relative flex flex-col items-start text-left group">
+                    <div class="relative mb-10 w-full h-16">
+                        <span class="absolute -top-8 -left-5 text-[110px] leading-none font-serif font-bold text-gray-800 opacity-30 select-none transition-transform group-hover:-translate-y-2 duration-500 z-0">03</span>
+                        <div class="absolute top-4 left-3 z-10">
+                            <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 11l-8 8a2.828 2.828 0 0 1-4-4l8-8m2 0l4-4a1 1 0 0 1 1.414 0l2.586 2.586a1 1 0 0 1 0 1.414l-4 4m-2-2l2 2"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-white font-bold uppercase text-base tracking-wide mb-3 z-10 relative">Ação Legal</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed pr-4 z-10 relative">
+                        Executamos a estratégia com precisão técnica e agressividade controlada.
+                    </p>
+                </div>
+
+                <div class="relative flex flex-col items-start text-left group">
+                    <div class="relative mb-10 w-full h-16">
+                        <span class="absolute -top-8 -left-5 text-[110px] leading-none font-serif font-bold text-gray-800 opacity-30 select-none transition-transform group-hover:-translate-y-2 duration-500 z-0">04</span>
+                        <div class="absolute top-4 left-3 z-10">
+                            <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04C2.329 10.258 3 15.714 3 17.577 3 18.725 3.656 19.781 4.5 20.5L12 22l7.5-1.5c.844-.719 1.5-1.775 1.5-2.923 0-1.863.671-7.319-.382-11.593z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-white font-bold uppercase text-base tracking-wide mb-3 z-10 relative">Resolução e Proteção</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed pr-4 z-10 relative">
+                        Garantimos o resultado e implementamos medidas de proteção futura.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-16 flex justify-center relative z-10">
+                <a href="#" class="px-8 py-4 bg-[#ab8953] hover:bg-[#8f703e] text-black font-bold text-sm rounded shadow-lg transition-colors uppercase tracking-wider">
+                    AGENDAR MINHA ANÁLISE INICIAL
+                </a>
+            </div>
+
+        </div>
+    </section>
+    <section class="py-20 bg-black border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12 mb-16">
+                <div class="w-full lg:w-1/2">
+    <div class="aspect-video rounded-lg overflow-hidden relative shadow-xl border border-gray-800">
+        <img src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?q=80&w=800&auto=format&fit=crop" alt="Martelo da Justiça e Gavel" class="w-full h-full object-cover">
+    </div>
+</div>
+                
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-3xl lg:text-4xl font-extrabold text-white leading-tight mb-8">
+                        JÁ RECUPERAMOS MAIS DE <span class="text-gold">R$ 10 MILHÕES</span> EM CAUSAS PARA NOSSOS CLIENTES E SOLUCIONAMOS MAIS DE 500 PROCESSOS COMPLEXOS.
+                    </h2>
+                    <a href="#" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-black bg-gold rounded shadow-lg hover:bg-goldHover transition-all duration-300 w-full sm:w-auto text-center transform hover:scale-105">
+                        PROTEGER MEU PATRIMÔNIO AGORA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-darkBg py-8 border-t border-gray-900 text-center text-sm text-gray-500">
+        <p>Vanguard Advocacia Estratégica &copy; 2026. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
